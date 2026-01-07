@@ -1,0 +1,404 @@
+/* =========================
+   RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 60px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.nav-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 100%;
+    object-fit: cover;
+}
+
+.brand {
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: 700;
+    color: #2c2c2c;
+}
+
+.right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* NAV LINKS AS BUTTONS */
+.nav-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: #ffffff;
+    background: linear-gradient(135deg, #c59d5f, #b08b4f);
+    padding: 12px 26px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 14px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.3s ease;
+    box-shadow: 0 6px 20px rgba(197,157,95,0.35);
+}
+
+.nav-link i {
+    font-size: 16px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background: linear-gradient(135deg, #b08b4f, #a07b45);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 28px rgba(176,139,79,0.5);
+}
+
+/* Responsive navbar */
+@media (max-width: 900px) {
+    .navbar {
+        padding: 16px 30px;
+    }
+
+    .right {
+        gap: 12px;
+    }
+
+    .nav-link span {
+        display: none; /* show only icons on small screens */
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.hero-section {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    font-family: "Space Grotesk", sans-serif;
+}
+
+.hero-bg {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.7),
+            rgba(0,0,0,0.7)
+        ),
+        url("images/Wewe wayanad.jpg");
+    background-size: cover;
+    background-position: center;
+    filter: blur(3px);
+    transform: scale(1.08);
+    z-index: 1;
+}
+
+.hero-card {
+    position: relative;
+    z-index: 2;
+    width: min(900px, 92%);
+    min-height: 520px;
+    background: url("images/Wewe wayanad.jpg") center / cover no-repeat;
+    border-radius: 28px;
+    box-shadow: 0 40px 80px rgba(0,0,0,0.45);
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    overflow: hidden;
+}
+
+.hero-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+    border-radius: 28px;
+    z-index: 1;
+}
+
+.hero-card-content {
+    position: relative;
+    z-index: 2;
+    padding: 60px 50px;
+    max-width: 600px;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+}
+
+.hero-card-content h2 {
+    font-family: "Dancing Script", cursive;
+    font-size: 48px;
+    margin-bottom: 20px;
+    font-weight: 700;
+    text-shadow: 0 4px 12px rgba(0,0,0,0.7);
+}
+
+.hero-card-content p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    opacity: 1;
+    text-shadow: 0 3px 10px rgba(0,0,0,0.6);
+}
+
+.hero-card-content .book-now {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 34px;
+    background: linear-gradient(135deg, #c59d5f, #b08b4f);
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 15px;
+    box-shadow: 0 10px 25px rgba(197,157,95,0.4);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.hero-card-content .book-now:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 32px rgba(197,157,95,0.55);
+}
+
+@media (max-width: 768px) {
+    .hero-card-content {
+        padding: 40px 30px;
+    }
+
+    .hero-card-content h2 {
+        font-size: 36px;
+    }
+
+    .hero-card-content p {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-card-content {
+        padding: 25px 20px;
+    }
+
+    .hero-card-content h2 {
+        font-size: 28px;
+    }
+
+    .hero-card-content p {
+        font-size: 14px;
+    }
+}
+
+/* =========================
+   FACILITIES SECTION
+========================= */
+.facilities-section {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+/* Faded Background */
+.facilities-bg {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+        url("images/green.jpg") center/cover no-repeat;
+    filter: blur(2px);
+    transform: scale(1.08);
+    z-index: 1;
+}
+
+/* Wrapper to hold content */
+.facilities-wrapper {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    width: 100%;
+    max-width: 1000px;
+    padding: 0 15px;
+}
+
+/* Section Title */
+.section-title {
+    font-size: 48px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 50px;
+    text-align: center;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.6);
+}
+
+/* Facility Card */
+.facility-card {
+    position: relative;
+    width: 100%;
+    max-width: 900px;
+    height: 520px;
+    border-radius: 26px;
+    overflow: hidden;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.45);
+    margin: 0 auto;
+}
+
+.facility-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Facility Content Overlay */
+.facility-content {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.35));
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 50px;
+    text-align: left;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.6);
+}
+
+.facility-content h2 {
+    font-size: 42px;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+.facility-content p {
+    font-size: 16px;
+    max-width: 550px;
+    line-height: 1.7;
+    opacity: 0.95;
+}
+
+/* Facility Controls */
+.facility-controls {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+}
+
+.facility-controls button {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    border: none;
+    background-color: #c59d5f;
+    color: #fff;
+    font-size: 20px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.facility-controls button:hover {
+    background-color: #b08b4f;
+    transform: translateY(-2px);
+}
+
+/* ====== Responsive ====== */
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 36px;
+        margin-bottom: 35px;
+    }
+
+    .facility-card {
+        height: 420px;
+    }
+
+    .facility-content {
+        padding: 35px;
+    }
+
+    .facility-content h2 {
+        font-size: 32px;
+    }
+
+    .facility-controls button {
+        width: 48px;
+        height: 48px;
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .section-title {
+        font-size: 28px;
+        margin-bottom: 25px;
+    }
+
+    .facility-card {
+        height: 320px;
+    }
+
+    .facility-content {
+        padding: 25px;
+    }
+
+    .facility-content h2 {
+        font-size: 24px;
+    }
+
+    .facility-content p {
+        font-size: 14px;
+    }
+
+    .facility-controls {
+        gap: 12px;
+    }
+
+    .facility-controls button {
+        width: 40px;
+        height: 40px;
+        font-size: 16px;
+    }
+}
+

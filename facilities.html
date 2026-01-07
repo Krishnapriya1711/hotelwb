@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeWe Wayanad | Facilities</title>
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+    <div class="left">
+        <img src="images/logo.jpg" class="nav-img" alt="WeWe Wayanad Logo">
+        <a href="index.html" class="brand">WeWe Wayanad</a>
+    </div>
+
+    <div class="right">
+        <a href="index.html" class="nav-link">
+            <i class="fa-solid fa-house"></i> Home
+        </a>
+        <a href="facilities.html" class="nav-link active">
+            <i class="fa-solid fa-concierge-bell"></i> Facilities
+        </a>
+        <a href="recreation.html" class="nav-link">
+            <i class="fa-solid fa-person-swimming"></i> Recreation
+        </a>
+        <a href="booking.html" class="nav-link book-now">
+            <i class="fa-solid fa-calendar-check"></i> Book Now
+        </a>
+        <a href="contact.html" class="nav-link">
+            <i class="fa-solid fa-phone"></i> Contact
+        </a>
+    </div>
+</nav>
+
+<!-- Facilities Section -->
+<section class="facilities-section">
+
+    <!-- Faded background -->
+    <div class="facilities-bg"></div>
+
+    <div class="facilities-wrapper">
+        <h1 class="section-title">Our Facilities</h1>
+
+        <!-- Facility Card -->
+        <div class="facility-card">
+            <img id="facilityImage" src="images/kitchen.png" alt="Kitchen Facility">
+
+            <div class="facility-content">
+                <h2 id="facilityTitle">Kitchen</h2>
+                <p id="facilityDesc">
+                    Fully equipped kitchen with cookware and appliances.
+                </p>
+            </div>
+        </div>
+
+        <!-- Controls -->
+        <div class="facility-controls">
+            <button onclick="prevFacility()">‹</button>
+            <button onclick="nextFacility()">›</button>
+        </div>
+
+    </div>
+
+</section>
+
+<script src="js/facilities.js"></script>
+</body>
+</html>
